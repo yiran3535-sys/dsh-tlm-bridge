@@ -1,0 +1,18 @@
+# dsh-tlm-bridge 的 bundle patch。
+# 行名必须与 package.json 的 name 一致，DSH 靠它解析插件。
+#
+# 说明：
+#   port            给 Minecraft 模组（tlm_dsh）连接的本机端口，只监听 127.0.0.1；0 = 关闭独立端口
+#   sessionId       预先绑定的会话 ID（留空 = 到「设置 → 插件 → dsh-tlm-bridge」里选择）
+#   prefix          发给会话的文本前缀模板，支持 {maid} {player} {text}；留空 = 原样发送
+#   replyTimeoutMs  等待会话回复的超时（毫秒）
+#
+# ⚠️ 插件设置页保存的值写在 $DSH_HOME/dsh-tlm-bridge/settings.json，优先级高于这里。
+- insert:
+    - id: dsh-tlm-bridge
+      name: dsh-tlm-bridge
+      config:
+        port: 17870
+        sessionId: ''
+        prefix: ''
+        replyTimeoutMs: 180000

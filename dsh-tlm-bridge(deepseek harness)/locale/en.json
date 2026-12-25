@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-tlm-bridge",
+    "description": "Choose a dsh session to chat with Touhou Little Maid in Minecraft over a local connection. Optionally enable maid tools so the model can inspect game state and control the maid."
+  }
+}
