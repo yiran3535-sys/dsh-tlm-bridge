@@ -1,6 +1,6 @@
 {
   "name": "dsh-tlm-bridge",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "在 dsh 中选择会话，即可让 Minecraft《车万女仆》通过本机连接与其对话；可选启用女仆工具。",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -22,7 +22,8 @@
     "icon.svg"
   ],
   "engines": {
-    "node": ">=22"
+    "node": ">=22",
+    "dsh": ">=0.1.7-rc.2 <0.3.1"
   },
   "keywords": [
     "dsh",

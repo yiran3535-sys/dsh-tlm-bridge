@@ -31,7 +31,7 @@
 
 1. 把 `dsh-tlm-bridge/` 目录安装进 DeepSeek Harness（见该目录的 README），并在
    **设置 → 插件 → dsh-tlm-bridge** 里选择一个要接通的会话。
-2. 把构建出的 `tlm_dsh-0.2.1.jar`（`build/libs/` 或 `dist/`）放进 Minecraft 的 `mods/` 目录。
+2. 把构建出的 `tlm_dsh-0.2.2.jar`（`build/libs/` 或 `dist/`）放进 Minecraft 的 `mods/` 目录。
 
 ## 使用
 
@@ -82,7 +82,7 @@
 JAVA_HOME=/path/to/jdk17 gradle jar
 ```
 
-产物：`build/libs/tlm_dsh-0.2.1.jar`（已 reobf 为 SRG 名称，可直接放进生产环境 mods 目录）。
+产物：`build/libs/tlm_dsh-0.2.2.jar`（已 reobf 为 SRG 名称，可直接放进生产环境 mods 目录）。
 `libs/touhoulittlemaid-1.5.3-forge+mc1.20.1.jar` 仅作编译期依赖，不会打进成品。
 
 ## 车万女仆函数（工具）

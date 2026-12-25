@@ -31,7 +31,7 @@ export const name = 'dsh-tlm-bridge'
 export const inject = []
 
 const APP = 'dsh-tlm-bridge'
-const VERSION = '0.2.1'
+const VERSION = '0.2.2'
 const DEFAULT_PORT = 17870
 const DEFAULT_TIMEOUT_MS = 180_000
 const MIN_TIMEOUT_MS = 5_000
